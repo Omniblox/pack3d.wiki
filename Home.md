@@ -23,3 +23,7 @@ From <https://www.michaelfogleman.com/pack3d/>:
  * "Constructing the Bounding Volume Hierarchy for a complex model may take a few seconds (3DBenchy is made up of 225,706 triangles!), but once built we can perform millions of collision checks per second."
 
  * "Within seconds we can find some nice arrangements..."
+
+ * "The code [...] consists of two binaries: **pack3d** for tightly packing objects via annealing and **binpack** to pack as many objects as possible into a specified volume (e.g. the volume of the printer)."
+
+ * "Note that pack3d runs until stopped, writing its output to disk whenever a new best is found."
