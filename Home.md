@@ -21,3 +21,5 @@ From ["Show HN: 3D Packing for 3D Printing"](https://news.ycombinator.com/item?i
 From <https://www.michaelfogleman.com/pack3d/>:
 
  * "Constructing the Bounding Volume Hierarchy for a complex model may take a few seconds (3DBenchy is made up of 225,706 triangles!), but once built we can perform millions of collision checks per second."
+
+ * "Within seconds we can find some nice arrangements..."
