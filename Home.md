@@ -1,0 +1,9 @@
+# Notes
+
+From ["Show HN: 3D Packing for 3D Printing"](https://news.ycombinator.com/item?id=14614304):
+
+ * ">Note that pack3d runs until stopped, writing its output to disk whenever a new best is found."
+
+ *  "I actually ran it over night to pack a model of a deer, packing 8 of them together."
+
+ * "So it could easily find arrangements that scored around 65% while the best it found was like 52% (lower is better and basically anything under 100% is better than naive packing)."
