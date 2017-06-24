@@ -17,3 +17,7 @@ From ["Show HN: 3D Packing for 3D Printing"](https://news.ycombinator.com/item?i
    * <https://github.com/kliment/simarrange> -- "STL 2D plate packer with collision simulation"
 
    * [SVGnest](http://svgnest.com/) -- "Free and Open Source nesting for CNC machines, lasers and plasma cutters"
+
+From <https://www.michaelfogleman.com/pack3d/>:
+
+ * "Constructing the Bounding Volume Hierarchy for a complex model may take a few seconds (3DBenchy is made up of 225,706 triangles!), but once built we can perform millions of collision checks per second."
