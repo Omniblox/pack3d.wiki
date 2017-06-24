@@ -27,3 +27,5 @@ From <https://www.michaelfogleman.com/pack3d/>:
  * "The code [...] consists of two binaries: **pack3d** for tightly packing objects via annealing and **binpack** to pack as many objects as possible into a specified volume (e.g. the volume of the printer)."
 
  * "Note that pack3d runs until stopped, writing its output to disk whenever a new best is found."
+
+ * Note: The annealing tool seems to require manually specifying a specific number of object copies (e.g. `pack3d 2 3DBenchy.stl  # tightly pack 2 boats`) if the goal is replicate one object. To arrange a single set of unique objects it can be called with `pack3d 1 *.stl  # tightly pack various meshes, one of each`.
