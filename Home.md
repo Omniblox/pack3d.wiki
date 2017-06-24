@@ -11,3 +11,9 @@ From ["Show HN: 3D Packing for 3D Printing"](https://news.ycombinator.com/item?i
  * "...in this case we also tend to get stuck in local minima a lot, because they are very deep troughs in the search space. (Annealing does still perform much better than hill climbing though, so it's still worthwhile.) So we can run multiple annealings in parallel and pick the best result."
 
  * "This is a bit of a naive optimization, though. Thermal properties have to be considered when planning SLS builds. Very dense cross sections will result in long laser scan times, and the quality of those benchies will suffer significantly."
+
+ * Other 2D/3D packing related projects mentioned:
+
+   * <https://github.com/kliment/simarrange> -- "STL 2D plate packer with collision simulation"
+
+   * [SVGnest](http://svgnest.com/) -- "Free and Open Source nesting for CNC machines, lasers and plasma cutters"
