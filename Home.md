@@ -7,3 +7,5 @@ From ["Show HN: 3D Packing for 3D Printing"](https://news.ycombinator.com/item?i
  *  "I actually ran it over night to pack a model of a deer, packing 8 of them together."
 
  * "So it could easily find arrangements that scored around 65% while the best it found was like 52% (lower is better and basically anything under 100% is better than naive packing)."
+
+ * "...in this case we also tend to get stuck in local minima a lot, because they are very deep troughs in the search space. (Annealing does still perform much better than hill climbing though, so it's still worthwhile.) So we can run multiple annealings in parallel and pick the best result."
